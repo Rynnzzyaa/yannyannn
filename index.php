@@ -91,11 +91,11 @@ $config = json_decode(file_get_contents(__DIR__ . '/hermes_config.json'), true) 
                 <p class="letter-salutation">Hai Nad,</p>
 
                 <p class="letter-para">
-                    Saat kamu buka halaman ini, mungkin kamu udah nggak bisa ngomong apa pun ke aku lagi. Mungkin pesan kamu udah nggak masuk, mungkin kita udah sama-sama sepakat buat berhenti, atau mungkin jarak yang sekarang ada di antara kita udah terlalu jauh buat disambung kayak dulu lagi.
+                    Saat kamu buka halaman ini, mungkin kamu udah nggak bisa ngomong apa pun ke aku lagi. Maaf karena aku yang akhirnya milih buat mengakhiri hubungan kita ini, meskipun aku tahu keputusan itu nggak mudah dan mungkin ninggalin luka buat kamu.
                 </p>
 
                 <p class="letter-para">
-                    Jujur, nggak pernah gampang buat nulis kalimat ini. Ruang ini dulunya kubuat karena aku pengen kamu selalu punya tempat pulang kalau lagi capek, pengen kamu nggak pernah ngerasa sendirian di hari-hari beratmu. Sekarang semuanya memang udah berubah, tapi semua cerita, tawa, recehnya obrolan kita, sampai hal-hal kecil yang pernah kita lewati bareng—nggak ada satu pun yang pernah kulupain.
+                    Jujur, nggak pernah gampang buat aku ngambil keputusan ini. Ruang ini dulunya kubuat karena aku pengen kamu selalu punya tempat pulang kalau lagi capek, pengen kamu nggak pernah ngerasa sendirian di hari-hari beratmu. Sekarang semuanya memang udah berubah, tapi semua cerita, tawa, recehnya obrolan kita, sampai hal-hal kecil yang pernah kita lewati bareng—nggak ada satu pun yang pernah kulupain.
                 </p>
 
                 <p class="letter-para">
@@ -105,7 +105,7 @@ $config = json_decode(file_get_contents(__DIR__ . '/hermes_config.json'), true) 
                 <blockquote class="letter-confession">
                     <i class="fa-solid fa-quote-left"></i>
                     <p>
-                        “Dan kalau kamu tanya apa yang sebenarnya masih ada di hati aku sampai detik ini—jujur, Nad... <strong>aku masih sayang banget sama kamu</strong>. Perasaan itu nggak pernah hilang dalam semalam cuma karena status kita berakhir. Bahkan kalau nanti aku harus belajar terbiasa tanpa kabarmu, di sudut paling tenang dalam doa-doaku, aku masih sayang sama kamu dan masih selalu pengen kamu baik-baik aja.”
+                        “Dan kalau kamu tanya apa yang sebenarnya masih ada di hati aku sampai detik ini—jujur, Nad... <strong>aku masih sayang banget sama kamu</strong>. Perasaan itu nggak pernah hilang cuma karena aku milih buat berhenti. Bahkan kalau nanti aku harus belajar terbiasa tanpa kabarmu, di sudut paling tenang dalam doa-doaku, aku masih sayang sama kamu dan masih selalu pengen kamu baik-baik aja.”
                     </p>
                 </blockquote>
 
