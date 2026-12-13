@@ -30,9 +30,9 @@ $config = json_decode(file_get_contents(__DIR__ . '/hermes_config.json'), true) 
                 <i class="fa-solid fa-envelope-open-text"></i>
             </div>
             <h2 class="auth-gate-title">Sebentar ya, <?= htmlspecialchars($config['nada_name']) ?>... 🕊️</h2>
-            <p class="auth-gate-desc">Ada pesan terakhir yang cuma ditujukan buat kamu. Jawab pertanyaan singkat ini dulu ya:</p>
+            <p class="auth-gate-desc">Ada pesan terakhir yang cuma aku tulis buat kamu. Jawab pertanyaan singkat ini dulu ya:</p>
             <div class="auth-question-box">
-                <span>Tanggal &amp; bulan berapa <strong>Riyan</strong> lahir? 🎂</span>
+                <span>Tanggal &amp; bulan berapa <strong>aku</strong> lahir? 🎂</span>
             </div>
             <form id="auth-gate-form" class="auth-gate-form">
                 <input type="text" id="auth-answer" class="auth-input" placeholder="Ketik jawaban, misal: 12 Mei" autocomplete="off" required>
@@ -91,7 +91,7 @@ $config = json_decode(file_get_contents(__DIR__ . '/hermes_config.json'), true) 
                 <p class="letter-salutation">Hai Nad,</p>
 
                 <p class="letter-para">
-                    Saat kamu buka halaman ini, mungkin kamu udah nggak bisa ngomong apa pun ke Riyan lagi. Mungkin pesan kamu udah nggak masuk, mungkin kita udah sama-sama sepakat buat berhenti, atau mungkin jarak yang sekarang ada di antara kita udah terlalu jauh buat disambung kayak dulu lagi.
+                    Saat kamu buka halaman ini, mungkin kamu udah nggak bisa ngomong apa pun ke aku lagi. Mungkin pesan kamu udah nggak masuk, mungkin kita udah sama-sama sepakat buat berhenti, atau mungkin jarak yang sekarang ada di antara kita udah terlalu jauh buat disambung kayak dulu lagi.
                 </p>
 
                 <p class="letter-para">
@@ -114,7 +114,7 @@ $config = json_decode(file_get_contents(__DIR__ . '/hermes_config.json'), true) 
                 </p>
 
                 <p class="letter-para">
-                    Kalau suatu saat kamu rindu masa-masa kita dulu, atau ngerasa dunia lagi nggak ramah sama kamu—ingat baik-baik kalau pernah ada seseorang bernama Riyan yang tulus banget sayang sama kamu, bangga ngelihat kamu bertahan sampai hari ini, dan nggak pernah sekalipun menyesal pernah mengenal kamu.
+                    Kalau suatu saat kamu rindu masa-masa kita dulu, atau ngerasa dunia lagi nggak ramah sama kamu—ingat baik-baik kalau pernah ada aku yang tulus banget sayang sama kamu, bangga ngelihat kamu bertahan sampai hari ini, dan nggak pernah sekalipun menyesal pernah mengenal kamu.
                 </p>
 
                 <p class="letter-para">

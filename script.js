@@ -41,7 +41,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     spawnParticles(12);
                 } else {
                     if (authError) {
-                        authError.textContent = 'Jawabannya belum tepat nih, Nad... Coba diingat lagi tanggal lahir Riyan ya.';
+                        authError.textContent = 'Jawabannya belum tepat nih, Nad... Coba diingat lagi tanggal lahirku ya.';
                         authError.classList.remove('hidden');
                     }
                     authAnswer.focus();
